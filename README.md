@@ -1,4 +1,4 @@
-# ⚡ Advanced Waybar Configuration
+# ⚡ Waybar Configuration
 
 Uma configuração focada em:
 
