@@ -1,6 +1,6 @@
 # ⚡ Advanced Waybar Configuration
 
-Uma configuração personalizada da entity["software","Waybar","Wayland status bar"] para entity["software","Hyprland","Wayland compositor"] focada em:
+Uma configuração focada em:
 
 * Minimalismo
 * Performance
@@ -114,7 +114,7 @@ sudo pacman -S python
 # 🖥️ Workspaces
 
 ```json
-"hyprland/workspaces": {
+  "hyprland/workspaces": {
   "format": "{id}",
   "on-scroll-up": "hyprctl dispatch workspace e+1",
   "on-scroll-down": "hyprctl dispatch workspace e-1",
@@ -136,7 +136,7 @@ sudo pacman -S python
 # 🪟 Window Title
 
 ```json
-"hyprland/window": {
+  "hyprland/window": {
   "format": "󰣇  {title}",
   "max-length": 40,
   "separate-outputs": true
@@ -154,7 +154,7 @@ Mostra:
 # 🎵 MPRIS
 
 ```json
-"mpris": {
+  "mpris": {
   "dynamic-order":["artist", "title"],
   "format":"{player_icon} {dynamic}",
   "format-paused":"{status_icon} <i>{dynamic}</i>",
@@ -182,7 +182,7 @@ Compatível com:
 ## CPU
 
 ```json
-"cpu": {
+  "cpu": {
   "format": " {usage}%",
   "interval": 1,
   "tooltip": true
@@ -192,7 +192,7 @@ Compatível com:
 ## RAM
 
 ```json
-"memory": {
+  "memory": {
   "format": " {used:0.1f}Gi"
 }
 ```
@@ -202,7 +202,7 @@ Compatível com:
 # 🔊 Audio
 
 ```json
-"pulseaudio": {
+  "pulseaudio": {
   "format": "{icon} {volume}%",
   "format-muted": " muted",
   "format-icons": {
@@ -226,7 +226,7 @@ Compatível com:
 # 🔔 Notifications
 
 ```json
-"custom/notification": {
+  "custom/notification": {
   "escape": true,
   "exec": "swaync-client -swb",
   "exec-if": "which swaync-client",
@@ -252,8 +252,8 @@ Integração completa com:
 # 🕒 Relógio Python
 
 ```json
-"custom/clock": {
-  "exec": "python3 /home/dias/.config/waybar/relogio.py",
+  "custom/clock": {
+  "exec": "python3 /home/"Seu usuario"/.config/waybar/relogio.py",
   "format": "󱑂  {}",
   "interval": 1,
   "return-type": "json"
@@ -387,8 +387,6 @@ pkill waybar && waybar
 
 Tema inspirado em:
 
-* Kali Linux
-* Cyberpunk
 * Minimalismo moderno
 * HUD futurista
 * Wayland setups modernos
@@ -414,7 +412,6 @@ Tema inspirado em:
 * Wayland
 * PipeWire
 * Python
-* AMD Ryzen 7 1700
 
 ---
 
