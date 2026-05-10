@@ -1,0 +1,65 @@
+* { min-height: 0; min-width: 0; font-family: Lexend,"JetBrainsMono NFP"; font-size: 11px; font-weight: 600; }
+
+/* Barra */
+window#waybar {
+  background-color: rgba(55, 22, 22, 0.268);
+  color: rgb(196, 227, 255);
+  padding: 10px;
+  animation: pulsar-barra 5s ease-in-out infinite;
+}
+
+/* WORKSPACES */
+#workspaces button {
+  background: rgba(0, 0, 0, 0.274);
+  color: rgba(255,255,255,0.677);
+  padding: 1px 6px;
+  margin: 1px;
+  border-radius: 8px;
+}
+#workspaces button.active {
+  color: #c0fdff;
+  background: rgba(80,48,0,0.537);
+  border-radius: 90px;
+}
+
+/* WINDOW TITLE */
+#window {color: #ffb700;}
+
+/* CLOCK PYTHON */
+#custom-clock.manha     { color: #fbd38d; }
+#custom-clock.tarde     { color: #f6ad55; }
+#custom-clock.noite     { color: #b794f4; }
+#custom-clock.madrugada { color: #81e6d9; }
+#custom-clock           {font-weight: bold;animation: pulsar-suave 6s ease-in-out infinite;}
+
+/* GROUP POWER DRAWER */
+#group-power {
+  background-color: rgba(111, 81, 81, 0);
+  color: rgb(159, 159, 159);
+  padding: 0 5px;
+  margin: 2px 2px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+#group-power {background-color: rgba(0,0,0,0.274);}
+#group-power .not-power {opacity: 0;transition: all 0.5s ease;}
+#group-power:hover .not-power {opacity: 1;}
+
+/* POWER ICON — FUNDO DO TAMANHO DO ÍCONE */
+#custom-power {padding: 0;margin: 0;background: #00000000;border-radius: 8px;}
+#custom-power label {padding: 4px 6px;}
+
+/* BOTÕES DO DRAWER */
+#custom-quit,#custom-lock,#custom-reboot {
+  font-size: 14px;
+  padding: 4px 6px;
+  margin-right: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Animações */
+@keyframes pulsar-suave {
+  0%  { opacity: 1; text-shadow: 0 0 0 rgba(255,255,255,0); }
+  50% { opacity: 0.8; text-shadow: 0 0 2px currentColor; }
+  100%{ opacity: 1; text-shadow: 0 0 0 rgba(255,255,255,0); }
+}
